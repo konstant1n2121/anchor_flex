@@ -1,0 +1,23 @@
+@import url(./header.css);
+@import url(./main.css);
+@import url(./footer.css);
+
+:root {
+  --bg: #f3f3f0; /* фон сторінки */
+  --card: #fff; /* фон карток */
+  --ink: #16181b; /* основний текст */
+  --mut: #686c73; /* другорядний текст */
+  --line: #e1e1dc; /* рамки й лінії */
+  --red: #e0442e; /* навчання */
+  --blue: #2e6db4; /* тіло */
+  --amb: #d4820f; /* побут */
+  --mag: #c2307a; /* розум */
+}
+
+body {
+  font-family:
+    Barlow,
+    Fira Sans;
+  margin: 0;
+  background-color: var(--bg);
+}
